@@ -1,0 +1,16 @@
+{
+  "name": "cognigy-tts",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "NODE_PATH=./node_modules node --test test/fish.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pino": "^8.11.0"
+  }
+}
